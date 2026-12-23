@@ -1,0 +1,1 @@
+const catalog = {"settings": {"name": "Power", "tagline": "افهم دروسك وحقق هدفك", "phone": ""}, "grades": [{"id": "g1", "name": "الأول الثانوي"}, {"id": "g2", "name": "الثاني الثانوي"}, {"id": "g3", "name": "الثالث الثانوي"}], "subjects": [], "teachers": [], "courses": [], "lessons": []};
